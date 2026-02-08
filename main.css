@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.container {
+  width: 1320px;
+  padding: 0px 20px;
+  margin: 0 auto;
+}
+
+.box {
+  width: 1320px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.linkk {
+  text-decoration: none;
+  color: black;
+}
+
+.linkk-one {
+  text-decoration: none;
+  color: black;
+}
+
+.btn {
+  padding: 15px 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: rgb(255, 208, 0);
+}
+
+.mac-ddd {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 80px;
+  margin-bottom: 100px;
+}
+
+.box-onee {
+  width: 300px;
+  padding-left: 20px;
+  margin-bottom: 40px;
+}
+
+.img-burger {
+  width: 900px;
+}
+
+.paa {
+  width: 100px;
+}
+
+.box-one {
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: column;
+}
+
+.bbb {
+  display: flex;
+}
+
+.mac-dddd {
+  display: flex;
+  gap: 100px;
+}
+
+.ul {
+  width: 160px;
+  padding-left: 0;
+}
+
+.li {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+.box-img {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ula {
+  display: flex;
+  gap: 25px;
+  padding-left: 0;
+}
